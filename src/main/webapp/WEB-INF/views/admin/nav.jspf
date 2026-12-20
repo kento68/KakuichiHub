@@ -1,0 +1,1 @@
+<nav class="admin-tabs" aria-label="管理者メニュー"><a href="<%=ctx%>/admin/dashboard">利用状況</a><a href="<%=ctx%>/admin/apps">アプリ管理</a><a href="<%=ctx%>/admin/categories">カテゴリ管理</a><a href="<%=ctx%>/admin/announcements">お知らせ管理</a></nav>

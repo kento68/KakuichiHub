@@ -1,0 +1,1 @@
+<%@ include file="header.jspf" %><section class="panel empty-state"><h1>ページを表示できませんでした</h1><p>対象が存在しない、非公開、または画面の有効期限が切れている可能性があります。</p><p>ファイル送信時は、画像1枚5MB以内・合計35MB以内で再度お試しください。</p><a class="button primary" href="<%=ctx%>/home">ホームへ戻る</a></section><%@ include file="footer.jspf" %>

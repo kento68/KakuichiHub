@@ -1,0 +1,2 @@
+</main><footer class="page-footer">WorkHub <span>社内アプリ統合プラットフォーム</span></footer></div><div id="toast" role="status" aria-live="polite"></div>
+<dialog id="shortcut-help"><h2>デスクトップに追加</h2><p>ショートカットファイル（.url）をダウンロードしました。</p><ol><li>ブラウザのダウンロードフォルダーを開きます。</li><li>ダウンロードしたファイルをデスクトップへ移動します。</li><li>ダブルクリックすると、対象アプリが直接開きます。</li></ol><p class="muted">アプリ本体はダウンロードされません。URLが変更された場合は再ダウンロードしてください。ダウンロードが始まらない場合は、ブラウザの通知を確認してください。</p><button class="button primary" id="close-shortcut" type="button">閉じる</button></dialog></body></html>
